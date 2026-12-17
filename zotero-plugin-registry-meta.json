@@ -1,0 +1,16 @@
+{
+  "id": "srt-cleaner-fr@lescribeaudio.com",
+  "name": "Le Scribe Audio — SRT/VTT Cleaner & IRaMuTeQ / CAQDAS Notes (FR)",
+  "description": "Offline Zotero 7 plugin converting .srt, .vtt, and .txt interview attachments into clean French-typographed child notes ready for IRaMuTeQ, Atlas.ti, and NVivo.",
+  "homepage": "https://lescribeaudio.com/transcription-audio-iramuteq-atlasti-analyse-textuelle",
+  "repo": "lescribeaudio/zotero-lescribeaudio-srt-fr",
+  "update_json": "https://raw.githubusercontent.com/lescribeaudio/zotero-lescribeaudio-srt-fr/main/update.json",
+  "tags": [
+    "notes",
+    "transcription",
+    "subtitles",
+    "qualitative-research",
+    "iramuteq",
+    "french"
+  ]
+}
