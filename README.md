@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](./LICENSE)
 [![Zotero 7](https://img.shields.io/badge/Zotero-7.0%2B-cc2936.svg)](https://www.zotero.org/)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-1e3a8a.svg)](./manifest.json)
+[![Zotero 中文社区 · 已收录](https://zotero-chinese.com/badges/listed.svg)](https://zotero-chinese.com/plugins/)
 
 Extension libre (**licence MIT**, **zéro dépendance**, **100 % hors-ligne**, aucun appel réseau) pour **Zotero 7**, conçue pour les chercheurs en sciences humaines et sociales (SHS), doctorants, ingénieurs d'études et équipes qualitatives utilisant **Zotero** avec **IRaMuTeQ**, **Atlas.ti**, **NVivo**, **MAXQDA** ou **TXM**.
 
